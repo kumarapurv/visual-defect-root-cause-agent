@@ -1,0 +1,25 @@
+# Project Specific Data (Too Large for GitHub)
+
+data/  
+defect\_detector/  
+reports/
+
+# Python System Files
+
+pycache/  
+\*.py\[cod\]  
+\*$py.class
+
+# Virtual Environments 
+
+env/  
+venv/  
+.env  
+.venv/
+
+# IDE & OS Settings
+
+.DS\_Store  
+.vscode/  
+.idea/  
+\*.ipynb\_checkpoints
